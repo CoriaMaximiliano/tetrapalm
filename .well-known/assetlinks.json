@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.dinki.tetrapalm",
+        "sha256_cert_fingerprints": ["65:97:51:20:30:BC:86:38:7A:6C:DB:E6:E6:DB:8A:13:54:A6:2A:A1:62:4D:6A:A7:F1:E8:33:AE:F3:F1:B2:66"]
+      }
+    }]
